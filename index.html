@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ID Médico de Emergencia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 font-sans pb-10">
+
+    <div class="bg-red-600 pt-8 pb-12 px-4 text-center shadow-lg text-white">
+        <div class="inline-block bg-white/20 backdrop-blur-md rounded-full px-4 py-1 mb-4">
+            <span class="text-xs font-black tracking-widest uppercase">Información de Emergencia</span>
+        </div>
+        <h1 class="text-3xl font-bold">JUAN PÉREZ</h1> <p class="mt-2 text-red-100">28 años • Tarija, Bolivia</p>
+    </div>
+
+    <div class="px-4 -mt-6 space-y-4 max-w-md mx-auto">
+        
+        <div class="bg-white rounded-3xl shadow-xl p-5 grid grid-cols-3 gap-4 border border-red-50 text-center text-slate-800">
+            <div>
+                <i data-lucide="droplets" class="text-red-600 mx-auto mb-1"></i>
+                <p class="text-xl font-black">O+</p>
+                <p class="text-[10px] text-slate-400 uppercase font-bold">Sangre</p>
+            </div>
+            <div class="border-x border-slate-100">
+                <i data-lucide="weight" class="text-blue-500 mx-auto mb-1"></i>
+                <p class="text-xl font-black">75kg</p>
+                <p class="text-[10px] text-slate-400 uppercase font-bold">Peso</p>
+            </div>
+            <div>
+                <i data-lucide="ruler" class="text-green-500 mx-auto mb-1"></i>
+                <p class="text-xl font-black">178cm</p>
+                <p class="text-[10px] text-slate-400 uppercase font-bold">Altura</p>
+            </div>
+        </div>
+
+        <div class="bg-orange-100 border-l-4 border-orange-500 p-4 rounded-r-xl">
+            <p class="text-xs font-bold text-orange-800 uppercase">Alergias</p>
+            <p class="text-slate-800 font-medium">Penicilina, Maní</p>
+        </div>
+
+        <div class="bg-white rounded-3xl shadow-lg p-5">
+            <h2 class="text-sm font-black text-slate-400 uppercase mb-4 tracking-wider">Contactos de Auxilio</h2>
+            <div class="flex items-center justify-between p-3 bg-slate-50 rounded-2xl border border-slate-100">
+                <div>
+                    <p class="font-bold text-slate-800">María Pérez</p>
+                    <p class="text-xs text-slate-500">Madre</p>
+                </div>
+                <a href="tel:+59170000000" class="bg-green-500 text-white p-3 rounded-xl">
+                    <i data-lucide="phone-call"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
